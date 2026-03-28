@@ -1,0 +1,27 @@
+{
+  "name": "count-duckula",
+  "displayName": "Count Duckula",
+  "description": "A Count Duckula theme for VS Code.",
+  "version": "0.0.2",
+  "publisher": "ollervides",
+  "icon": "images/logo.png",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Count Duckula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/count-duckula-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/victor-ollervides/count-duckula.git"
+  }
+}
